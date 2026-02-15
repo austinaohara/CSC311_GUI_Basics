@@ -1,13 +1,12 @@
 package edu.farmingdale.csc311_gui_basics;
 
 import javafx.fxml.FXML;
-import javafx.scene.control.Label;
 import javafx.scene.paint.Color;
 import javafx.scene.shape.Circle;
 import javafx.scene.shape.Ellipse;
 import javafx.scene.shape.Polyline;
 
-public class HelloController {
+public class AustinController {
     @FXML private Circle circleEyeLeft;
     @FXML private Circle circleEyeRight;
 

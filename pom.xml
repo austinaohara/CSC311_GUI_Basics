@@ -61,7 +61,7 @@
                         <id>default-cli</id>
                         <configuration>
                             <mainClass>
-                                edu.farmingdale.csc311_gui_basics/edu.farmingdale.csc311_gui_basics.HelloApplication
+                                edu.farmingdale.csc311_gui_basics/edu.farmingdale.csc311_gui_basics.AustinApplication
                             </mainClass>
                             <launcher>app</launcher>
                             <jlinkZipName>app</jlinkZipName>
