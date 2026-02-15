@@ -1,3 +1,7 @@
 #labelName {
     -fx-rotate: -45;
 }
+
+#buttonMain {
+    -fx-background-color: red;
+}
