@@ -5,3 +5,7 @@
 #buttonMain {
     -fx-background-color: red;
 }
+
+#paneMain {
+    -fx-background-color: lightgreen;
+}
